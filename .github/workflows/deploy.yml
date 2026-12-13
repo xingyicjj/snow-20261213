@@ -1,4 +1,4 @@
-name: Deploy雪山网页
+name: Deploy snow page
 on:
   push:
     branches: [main]
